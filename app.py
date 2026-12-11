@@ -68,7 +68,10 @@ def coursework_page():
 def planner_page():
     st.title("Campus Event Budget Planner")
     st.caption("Fictional estimate only. No bookings or payments.")
-
+    with st.expander("How this estimate works"):
+        st.write("Events with 50 or more attendees receive a 10% discount on refreshments.")
+        st.write("The room fee remains the same regardless of attendance.")
+        st.write("A remaining balance of zero means the event is within budget.")
     attendees = st.number_input("Attendees", min_value=1,
                                 max_value=200, value=20, step=1)
 

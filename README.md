@@ -1,32 +1,41 @@
-# Project #1: AI-assisted learning portfolio
+## CIS 211 Project 1 - Learning Portfolio
 
-This is the **incomplete student starter**, not a finished project.
-Complete the TODO sections using the Project #1 guide and PROJECT_SPEC.md.
+This project demonstrates what I have learned throughout
+CIS 211 using Python and Streamlit. It is intended for
+students interested in Python and web development.
 
-## Files
-- app.py: supplied three-page navigation and incomplete page bodies.
-- planner.py: fixed sample rates and two incomplete calculation functions.
-- requirements.txt: Streamlit dependency declaration.
-- test_planner.py: supplied checks; failures are expected before the functions are completed.
-- PROJECT_SPEC.md: assignment rules; keep unchanged.
+## Website Pages
 
-## Run in a Python-enabled Codespace
+- Home: An introduction to my portfolio and skills.
+- Coursework: A description of my previous CIS 211 labs.
+- Event Planner: An interactive campus event budget calculator.
+
+## How to Run
+
 ```sh
 python -m pip install -r requirements.txt
-python -m streamlit run app.py --server.address 0.0.0.0 --server.port 8501
+python -m streamlit run app.py
 ```
-Use the forwarded port 8501 to preview. The preview URL is not the final public deployment.
-Run the calculation checks in another terminal:
+
+## Testing
+
 ```sh
 python -m unittest -v test_planner.py
 ```
 
-## Finish this README before submission
-Replace this section with your app purpose and audience, page descriptions, actual live
-Streamlit URL, how to run the app, supplied/AI-assisted material credits, and known limits.
-Keep an accurate statement that the rates are fictional and the app does not book an
-event, take payment, or save a customer record. AI use is for development; this app
-must NOT require a model API key or an AI subscription to run.
+## Live Website
 
-Only public-safe source belongs here. Put your private report, AI log, screenshots,
-and identification details in Brightspace, not GitHub. Preserve earlier lab repositories.
+Streamlit link will be added after deployment.
+
+## AI Assistance
+
+GitHub Copilot was used to assist with the final code review.
+
+## Credits
+
+Starter files provided by my CIS 211 instructor.
+
+## Limitations
+
+All prices are fictional. The application does not process
+payments, book events or store visitor information.
